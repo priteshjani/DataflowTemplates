@@ -1,0 +1,23 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 132-491-319
+127.0.0.1 - - [03/Dec/2025 17:46:21] "[35m[1mPOST /api/persons HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2025 17:46:21] "[35m[1mPOST /api/persons HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2025 17:46:21] "GET /api/persons HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2025 17:46:22] "[35m[1mPOST /api/relationships HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2025 17:46:22] "GET /api/persons/1 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2025 17:46:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2025 17:47:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2025 17:47:13] "GET /static/css/styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2025 17:47:13] "GET /static/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2025 17:47:14] "GET /api/persons HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2025 17:47:15] "[35m[1mPOST /api/persons HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2025 17:47:15] "GET /api/persons HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2025 17:47:15] "GET /api/persons/3 HTTP/1.1" 200 -
