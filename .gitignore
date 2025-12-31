@@ -25,3 +25,10 @@
 **/*.tfstate
 **/*.tfstate.backup
 **/.terraform*
+
+# Finance AML Demo
+finance-aml-demo/frontend/node_modules/
+finance-aml-demo/backend/__pycache__/
+finance-aml-demo/backend/*.pyc
+node_modules/
+.env
